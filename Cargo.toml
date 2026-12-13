@@ -20,7 +20,7 @@ tokio-tungstenite = { version = "0.30", default-features = false, features = ["c
 # Without this the agent panics on its first wss:// connection.
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
 futures-util = { version = "0.3", default-features = false, features = ["sink"] }
-if-addrs = "0.15.0"
+if-addrs = "0.16.0"
 
 [dev-dependencies]
 # Only the tests need a movable clock; the write-deadline arithmetic spans
